@@ -1,0 +1,40 @@
+@backend_HostAddress = http://localhost:5184
+
+GET {{backend_HostAddress}}/api/requests
+Accept: application/json
+
+###
+
+GET {{backend_HostAddress}}/api/chats/
+Accept: application/json
+
+###
+
+POST {{backend_HostAddress}}/api/chats/
+Content-Type: application/json
+
+{
+  "title": "New chat"
+}
+
+###
+
+@chatId = 00000000-0000-0000-0000-000000000000
+
+PATCH {{backend_HostAddress}}/api/chats/{{chatId}}/title
+Content-Type: application/json
+
+{
+  "title": "Renamed chat"
+}
+
+###
+
+POST {{backend_HostAddress}}/api/chats/{{chatId}}/messages/text
+Content-Type: application/json
+
+{
+  "text": "Hello from a C# client"
+}
+
+###

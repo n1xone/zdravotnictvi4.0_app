@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Ux5YsRF3AXE=",
+  "success": true,
+  "projectFilePath": "/home/zq/Документы/zdravotnictvi4_app/backend/backend.csproj",
+  "expectedPackageFiles": [
+    "/home/zq/.nuget/packages/microsoft.aspnetcore.openapi/10.0.4/microsoft.aspnetcore.openapi.10.0.4.nupkg.sha512",
+    "/home/zq/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
